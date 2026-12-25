@@ -1,0 +1,14 @@
+[project]
+name="voicefix"
+version="0.1.0"
+requires-python=">=3.12,<3.13"
+dependencies=["fastapi","pydantic>=2","pydantic-settings","openai>=2","uvicorn","sqlalchemy>=2","python-multipart"]
+
+[dependency-groups]
+dev=["pytest","httpx","ruff"]
+
+[tool.uv.workspace]
+members=[]
+[tool.pytest.ini_options]
+pythonpath=["."]
+testpaths=["tests"]

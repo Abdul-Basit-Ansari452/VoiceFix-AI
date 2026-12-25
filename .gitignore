@@ -1,0 +1,17 @@
+.env*
+!.env.example
+.venv/
+*.db*
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.qa/
+*.wav
+*.mp3
+*.webm
+pytest-cache-files-*/

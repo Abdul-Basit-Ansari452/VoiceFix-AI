@@ -1,0 +1,144 @@
+{
+  "customers": [
+    [
+      "C01",
+      "Ayesha Khan"
+    ],
+    [
+      "C02",
+      "Omar Ali"
+    ],
+    [
+      "C03",
+      "Sara Malik"
+    ]
+  ],
+  "orders": [
+    [
+      "QB-1005",
+      "C01",
+      "2026-12-24",
+      "Preparing",
+      "P1",
+      2
+    ],
+    [
+      "QB-1050",
+      "C01",
+      "2026-12-23",
+      "Pending",
+      "P2",
+      1
+    ],
+    [
+      "QB-0914",
+      "C01",
+      "2026-12-20",
+      "Delivered",
+      "P3",
+      1
+    ],
+    [
+      "QB-2014",
+      "C02",
+      "2026-12-24",
+      "In transit",
+      "P4",
+      3
+    ],
+    [
+      "QB-2015",
+      "C02",
+      "2026-12-21",
+      "Delivered",
+      "P1",
+      1
+    ],
+    [
+      "QB-3021",
+      "C03",
+      "2026-12-24",
+      "Pending",
+      "P2",
+      2
+    ]
+  ],
+  "products": [
+    [
+      "P1",
+      "Zinger Burger",
+      550,
+      [
+        "zinger"
+      ],
+      [
+        "Regular",
+        "Large"
+      ],
+      [
+        "No mayo",
+        "Extra cheese"
+      ]
+    ],
+    [
+      "P2",
+      "Chicken Pizza",
+      1100,
+      [
+        "pizza"
+      ],
+      [
+        "Medium",
+        "Large"
+      ],
+      [
+        "Extra cheese",
+        "No onions"
+      ]
+    ],
+    [
+      "P3",
+      "Chicken Biryani",
+      450,
+      [
+        "biryani"
+      ],
+      [
+        "Regular",
+        "Large"
+      ],
+      [
+        "Less spicy",
+        "Extra spicy"
+      ]
+    ],
+    [
+      "P4",
+      "Masala Fries",
+      250,
+      [
+        "fries"
+      ],
+      [
+        "Regular",
+        "Large"
+      ],
+      [
+        "No salt"
+      ]
+    ]
+  ],
+  "policies": {
+    "cancel_order": [
+      "Pending",
+      "Preparing"
+    ],
+    "modify_order": [
+      "Pending",
+      "Preparing"
+    ],
+    "request_refund": [
+      "Delivered"
+    ]
+  }
+}

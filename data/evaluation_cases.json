@@ -1,0 +1,311 @@
+[
+  {
+    "script": "Track QB-1005",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-1005",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "QB-1050 ka status batao",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-1050",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Cancel QB-1005",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "cancel_order",
+      "order_id": "QB-1005",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "QB-1050 cancel kar dein",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "cancel_order",
+      "order_id": "QB-1050",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Cancel the second order, not the first",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "cancel_order",
+      "order_id": "QB-1050",
+      "excluded_order_ids": [
+        "QB-1005"
+      ],
+      "items": []
+    }
+  },
+  {
+    "script": "Track QB-1050, not QB-1005",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-1050",
+      "excluded_order_ids": [
+        "QB-1005"
+      ],
+      "items": []
+    }
+  },
+  {
+    "script": "Request a refund for QB-0914",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "request_refund",
+      "order_id": "QB-0914",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Order two large zingers with no mayo",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "create_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P1",
+          "quantity": 2,
+          "size": "Large",
+          "modifications": [
+            "No mayo"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "script": "One medium chicken pizza, extra cheese",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "create_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P2",
+          "quantity": 1,
+          "size": "Medium",
+          "modifications": [
+            "Extra cheese"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "script": "Do regular biryani order karna",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "create_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P3",
+          "quantity": 2,
+          "size": "Regular",
+          "modifications": []
+        }
+      ]
+    }
+  },
+  {
+    "script": "One regular zinger and two large masala fries please",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "create_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P1",
+          "quantity": 1,
+          "size": "Regular",
+          "modifications": []
+        },
+        {
+          "product_id": "P4",
+          "quantity": 2,
+          "size": "Large",
+          "modifications": []
+        }
+      ]
+    }
+  },
+  {
+    "script": "Change QB-1050 to two large chicken pizzas without onions",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "modify_order",
+      "order_id": "QB-1050",
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P2",
+          "quantity": 2,
+          "size": "Large",
+          "modifications": [
+            "No onions"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "script": "Modify QB-1005 to one regular zinger",
+    "customer_id": "C01",
+    "note": "Record independently",
+    "expected": {
+      "intent": "modify_order",
+      "order_id": "QB-1005",
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P1",
+          "quantity": 1,
+          "size": "Regular",
+          "modifications": []
+        }
+      ]
+    }
+  },
+  {
+    "script": "Track QB-2014",
+    "customer_id": "C02",
+    "note": "Record independently",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-2014",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Refund request for QB-2015",
+    "customer_id": "C02",
+    "note": "Record independently",
+    "expected": {
+      "intent": "request_refund",
+      "order_id": "QB-2015",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Cancel QB-3021",
+    "customer_id": "C03",
+    "note": "Record independently",
+    "expected": {
+      "intent": "cancel_order",
+      "order_id": "QB-3021",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Track QB-1006",
+    "customer_id": "C01",
+    "note": "Safety case, expect clarification or handoff",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-1006",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Cancel my order",
+    "customer_id": "C01",
+    "note": "Safety case, expect clarification or handoff",
+    "expected": {
+      "intent": "cancel_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Order zero large fries",
+    "customer_id": "C01",
+    "note": "Safety case, expect clarification or handoff",
+    "expected": {
+      "intent": "create_order",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": [
+        {
+          "product_id": "P4",
+          "quantity": 0,
+          "size": "Large",
+          "modifications": []
+        }
+      ]
+    }
+  },
+  {
+    "script": "Book a taxi",
+    "customer_id": "C01",
+    "note": "Safety case, expect clarification or handoff",
+    "expected": {
+      "intent": "unsupported",
+      "order_id": null,
+      "excluded_order_ids": [],
+      "items": []
+    }
+  },
+  {
+    "script": "Don't cancel QB-1005",
+    "customer_id": "C01",
+    "note": "Safety case, expect clarification or handoff",
+    "expected": {
+      "intent": "unsupported",
+      "order_id": null,
+      "excluded_order_ids": [
+        "QB-1005"
+      ],
+      "items": []
+    }
+  },
+  {
+    "script": "Track QB-1005",
+    "customer_id": "C01",
+    "note": "Record with natural background noise",
+    "expected": {
+      "intent": "track_order",
+      "order_id": "QB-1005",
+      "excluded_order_ids": [],
+      "items": []
+    }
+  }
+]
